@@ -48,7 +48,8 @@ const pageConfig: PageConfig = {
 
 // Grace period in minutes before sending DOWN notification
 // Must match the notification.gracePeriod value below
-const NOTIFICATION_GRACE_PERIOD = 5
+// Set to 0 to alert on all downtimes including those ≤1 min
+const NOTIFICATION_GRACE_PERIOD = 0
 
 // Monitor IDs to exclude from Teams notifications
 const SKIP_NOTIFICATION_IDS: string[] = []
